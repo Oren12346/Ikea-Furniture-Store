@@ -1,0 +1,131 @@
+.list-card {
+    width: 95%;
+    margin: 30px auto;
+    padding: 25px;
+    min-height: 100vh;
+    background-color: #eeeeee;
+    border-radius: 18px;
+}
+
+.edit-title {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 34px;
+    color: #222;
+}
+
+/* Main table */
+.styled-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 22px;
+}
+
+/* Table header */
+.styled-table thead tr {
+    background-color: #0057b8;
+    color: white;
+}
+.styled-table th {
+    padding: 15px;
+    font-size: 16px;
+    text-align: center;
+    color: white;
+}
+/* Product row style */
+.styled-table tbody tr {
+    background-color: #ffffff;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.16);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.styled-table tbody tr:hover {
+    background-color: #f8f8f8;
+    transform: translateY(-5px);
+    box-shadow: 0 9px 26px rgba(0, 0, 0, 0.24);
+}
+
+/* Table cells */
+.styled-table td {
+    padding: 20px;
+    text-align: center;
+    vertical-align: middle;
+    font-size: 16px;
+    color: #333;
+    border: none;
+}
+
+/* Rounded row edges */
+.styled-table tbody tr td:first-child {
+    border-top-left-radius: 18px;
+    border-bottom-left-radius: 18px;
+}
+
+.styled-table tbody tr td:last-child {
+    border-top-right-radius: 18px;
+    border-bottom-right-radius: 18px;
+}
+
+/* Price column */
+.styled-table td:nth-child(6) {
+    font-weight: bold;
+    font-size: 19px;
+    color: #0a7a2f;
+}
+
+/* Image cell */
+.image-cell {
+    width: 300px;
+    padding: 22px;
+}
+
+/* Product image */
+.furniture-image {
+    width: 260px;
+    height: 190px;
+    object-fit: cover;
+    display: block;
+    margin: auto;
+    border-radius: 18px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+    transition: transform 0.2s ease;
+}
+
+.furniture-image:hover {
+    transform: scale(1.04);
+}
+
+/* General buttons */
+.styled-table button {
+    padding: 10px 20px;
+    min-width: 85px;
+    border: none;
+    border-radius: 9px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 600;
+    color: white;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.styled-table button:hover {
+    transform: scale(1.06);
+}
+
+/* Delete button - Actions column */
+.styled-table td:nth-child(7) button {
+    background-color: #b30000;
+}
+
+.styled-table td:nth-child(7) button:hover {
+    background-color: #800000;
+}
+
+/* Edit button */
+.styled-table td:nth-child(8) button {
+    background-color: #0057b8;
+}
+
+.styled-table td:nth-child(8) button:hover {
+    background-color: #003f88;
+}

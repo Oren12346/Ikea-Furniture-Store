@@ -1,0 +1,95 @@
+{
+  "info": {
+    "_postman_id": "fa1049b8-dd37-4c18-8f47-9886869f9971",
+    "name": "IKea- furniture",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "51856877",
+    "_collection_link": "https://go.postman.co/collection/51856877-fa1049b8-dd37-4c18-8f47-9886869f9971?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "all furnitures",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:4000/api/furnitures",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "4000",
+          "path": [
+            "api",
+            "furnitures"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "getonefurniture",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"typeId\": 3,\r\n    \"dimensions\": \" 900x400x100\",\r\n    \"color\": \"green\",\r\n    \"price\": 700\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:4000/api/furnitures",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "4000",
+          "path": [
+            "api",
+            "furnitures"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "add furniture",
+      "request": {
+        "method": "POST",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "update furniture",
+      "request": {
+        "method": "PUT",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "DELETE furniture",
+      "request": {
+        "method": "DELETE",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "furniture types",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    }
+  ]
+}
